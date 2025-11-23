@@ -31,4 +31,4 @@ sudo systemctl daemon-reload
 sudo systemctl enable --now license-agent.service
 
 echo "Installation complete!"
-echo "Agent running at http://127.0.0.1:3001"
+echo "Agent running at http://0.0.0.0:3001"

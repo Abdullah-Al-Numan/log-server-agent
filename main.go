@@ -139,7 +139,7 @@ func main() {
 		json.NewEncoder(w).Encode(resp)
 	})
 
-	addr := "127.0.0.1:" + port
+	addr := "0.0.0.0:" + port
 	log.Printf("license-agent listening on %s\n", addr)
 	if err := http.ListenAndServe(addr, mux); err != nil {
 		log.Fatal(err)
